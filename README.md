@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:170e28,40:3a2560,75:8e6cc4,100:cdb4ff&section=header&animation=fadeIn" width="100%" alt="" />
+<img src="assets/header.svg" width="100%" alt="" />
 
 <a href="https://callisto-portifolio.vercel.app/"><img src="assets/banner.jpg" alt="CALLISTO in sparkling lilac letters between a gold crescent moon and two planets" width="100%" /></a>
 
 <p><a href="https://callisto-portifolio.vercel.app/"><img src="https://img.shields.io/badge/portfolio-1a1030?style=for-the-badge&logo=vercel&logoColor=e2bd62" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/callisto-m-30a9a0301/"><img src="https://img.shields.io/badge/linkedin-1a1030?style=for-the-badge&logo=linkedin&logoColor=cdb4ff" alt="LinkedIn" /></a>&nbsp;<a href="mailto:cmmascoloti@gmail.com"><img src="https://img.shields.io/badge/email-1a1030?style=for-the-badge&logo=gmail&logoColor=cdb4ff" alt="Email" /></a>&nbsp;<a href="https://mesferatus.itch.io/memento-mori"><img src="https://img.shields.io/badge/itch.io-1a1030?style=for-the-badge&logo=itchdotio&logoColor=e2bd62" alt="itch.io" /></a></p>
 
-<img src="assets/stars.svg" width="100%" alt="" />
+<img src="assets/stars-only.svg" width="100%" alt="" />
 
 ## ☾ About ☽
 
