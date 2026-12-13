@@ -35,7 +35,7 @@ What I enjoy most is taking a messy process apart, finding where it breaks, and 
 | [**Sentinel Kit**](https://github.com/mesferatus/sentinel-kit) | A desktop kit for studying defensive security on a test network I control. | Electron · Vue · Python |
 | [**Ethernet FCS Lab**](https://github.com/mesferatus/ethernet-fcs-lab) | Shows step by step how the FCS catches a corrupted Ethernet frame. | Java · JavaFX · networks |
 | [**Postgres Replica Lab**](https://github.com/mesferatus/postgres-replica-lab) | Two PostgreSQL instances in Docker, so you can watch asynchronous replication happen. | PostgreSQL · Docker · Node.js |
-| [**Kairotec**](https://github.com/mesferatus/mudar-nome-depois-) | A local-first planner: calendar, notes, a delivery board and a spreadsheet that stays in sync. | TypeScript · local-first |
+| [**Kairotec**](https://github.com/mesferatus/kairotec) | A local-first planner: calendar, notes, a delivery board and a spreadsheet that stays in sync. | TypeScript · local-first |
 
 <div align="center">
 
