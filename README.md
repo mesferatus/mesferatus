@@ -6,6 +6,8 @@
 
 <p><a href="https://callisto-portifolio.vercel.app/"><img src="https://img.shields.io/badge/portfolio-1a1030?style=for-the-badge&logo=vercel&logoColor=e2bd62" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/callisto-m-30a9a0301/"><img src="https://img.shields.io/badge/linkedin-1a1030?style=for-the-badge&logo=linkedin&logoColor=cdb4ff" alt="LinkedIn" /></a>&nbsp;<a href="mailto:cmmascoloti@gmail.com"><img src="https://img.shields.io/badge/email-1a1030?style=for-the-badge&logo=gmail&logoColor=cdb4ff" alt="Email" /></a>&nbsp;<a href="https://mesferatus.itch.io/memento-mori"><img src="https://img.shields.io/badge/itch.io-1a1030?style=for-the-badge&logo=itchdotio&logoColor=e2bd62" alt="itch.io" /></a></p>
 
+<img src="assets/stars-only.svg" width="100%" alt="" />
+
 ## ☾ About ☽
 
 </div>
@@ -67,7 +69,7 @@ What I enjoy most is taking a messy process apart, finding where it breaks, and 
 
 ## ✦ GitHub activity ✦
 
-<img src="https://mesferatus-activity-graph.vercel.app/graph?username=mesferatus&bg_color=0d1117&color=cdb4ff&line=e2bd62&point=f4ecd8&area_color=4a3275&area=true&hide_border=true&custom_title=Last%2031%20days&title_color=cdb4ff" width="100%" alt="Contribution activity over the last 31 days" />
+<img src="assets/activity.svg" width="100%" alt="Contribution activity over the last 31 days" />
 
 <img src="assets/stars.svg" width="100%" alt="" />
 
