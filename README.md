@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="" />
+<img src="assets/header-waves.svg" width="100%" alt="" />
 
 <a href="https://callisto-portifolio.vercel.app/"><img src="assets/banner.jpg" alt="CALLISTO in sparkling lilac letters between a gold crescent moon and two planets" width="100%" /></a>
 
