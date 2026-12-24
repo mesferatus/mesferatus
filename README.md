@@ -6,6 +6,7 @@
 
 <p><a href="https://callisto-portifolio.vercel.app/"><img src="https://img.shields.io/badge/portfolio-1a1030?style=for-the-badge&logo=vercel&logoColor=e2bd62" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/callisto-m-30a9a0301/"><img src="https://img.shields.io/badge/linkedin-1a1030?style=for-the-badge&logo=linkedin&logoColor=cdb4ff" alt="LinkedIn" /></a>&nbsp;<a href="mailto:cmmascoloti@gmail.com"><img src="https://img.shields.io/badge/email-1a1030?style=for-the-badge&logo=gmail&logoColor=cdb4ff" alt="Email" /></a>&nbsp;<a href="https://mesferatus.itch.io/memento-mori"><img src="https://img.shields.io/badge/itch.io-1a1030?style=for-the-badge&logo=itchdotio&logoColor=e2bd62" alt="itch.io" /></a></p>
 
+<img src="assets/stars-only.svg" width="100%" alt="" />
 
 ## ☾ About ☽
 
